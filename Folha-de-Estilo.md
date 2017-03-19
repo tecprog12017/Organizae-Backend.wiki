@@ -3,15 +3,15 @@
 | Versão | Data | Editor | Motivo da Edição |
 | ------ | ---- | ------ | ---------------- |
 | 1.0 | 19/03/2017 | Fabíola Malta | Criando a folha de estilo |
-
+| 1.1 | 19/03/2017 | Fabíola Malta | Atualizando o sumário |
 ------------------------------------
 
 ## Sumário
 
-* 1 [Introdução](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#1-introdu%C3%A7%C3%A3o)
-* 2 [Padrões de Estilo](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#2-padr%C3%B5es-de-estilo)
-  - 2.1 [Padrões Gerais](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#21-padr%C3%B5es-gerais)
-  - 2.2 [Padrões de Typescript](https://github.com/tecprog12017/Organizae-Frontend/wiki/Folha-de-Estilo#22-padr%C3%B5es-de-typescript)
+* 1 [Introdução](https://github.com/tecprog12017/Organizae-Backend/wiki/Folha-de-Estilo#1-introdu%C3%A7%C3%A3o)
+* 2 [Padrões de Estilo](https://github.com/tecprog12017/Organizae-Backend/wiki/Folha-de-Estilo#2-padr%C3%B5es-de-estilo)
+  - 2.1 [Padrões Gerais](https://github.com/tecprog12017/Organizae-Backend/wiki/Folha-de-Estilo#21-padr%C3%B5es-gerais)
+  - 2.2 [Padrões para node.js](https://github.com/tecprog12017/Organizae-Backend/wiki/Folha-de-Estilo#22-padr%C3%B5es-para-nodejs)
 
 ## 1. Introdução
 
