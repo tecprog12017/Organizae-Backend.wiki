@@ -24,7 +24,7 @@
 
 ## 2.2 Padrões para node.js
 
-Foi definido pelo grupo que se utilizaria os padrões JavaScript sugeridos pelo [npm](https://www.npmjs.com/package/node-style-guide). Os seguintes padrões devem ser seguidos e respeitados.
+Foi definido pelo grupo que se utilizaria os padrões JavaScript sugeridos pelo Felix Geisendörfer e disponível no [github](https://github.com/felixge/node-style-guide). Os seguintes padrões devem ser seguidos e respeitados.
 
 ### Condicionais
 
