@@ -10,12 +10,12 @@
 
 ---
 
-##Backlog da Sprint
+## Backlog da Sprint
 * **HT1** -  
 * **HT2** - 
 
 ---
 
-###Pairs
+### Pairs
 
-###Velocity
+### Velocity
