@@ -9,10 +9,10 @@
 
 ## Summary
 
-* 1 [Introduction]()
-* 2 [Style Patterns]()
-  - 2.1 [General Patterns](https://github.com/tecprog12017/Organizae-Frontend/wiki/Style-Sheet#21-general-patterns)
-  - 2.2 [Node.js Patters]()
+* 1 [Introduction](https://github.com/tecprog12017/Organizae-Frontend/wiki/Style-Sheet#1-introduction)
+* 2 [Style Patterns](https://github.com/tecprog12017/Organizae-Backend/wiki/Style-Sheet#2-style-patterns)
+  - 2.1 [General Patterns](https://github.com/tecprog12017/Organizae-Backend/wiki/Style-Sheet#21-general-patterns)
+  - 2.2 [Node.js Patterms](https://github.com/tecprog12017/Organizae-Backend/wiki/Style-Sheet#22-nodejs-pattern)
 
 ## 1. Introduction
 
