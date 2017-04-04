@@ -16,7 +16,7 @@
 
 ## 1. Introduction
 
-  This document was created to define style sheet to be used by _Organizaê_ developers, defining a pattern to be used in our code. For the application backend, this document is defining patters for **JavaScript** documents (Node.js).
+  This document was created to define style sheet to be used by _Organizaê_ developers, defining a pattern to be used in our code. For the application backend, this document is defining patterns for **JavaScript** documents (Node.js).
 
 ## 2. Style Patterns
 
@@ -25,7 +25,7 @@
 
 ## 2.2 Node.js pattern
 
-It was defined that we will be using JavaScript patterns sugested by Felix Geisendörfer and available on [github](https://github.com/felixge/node-style-guide). We only selected things from our interest and the style sheet will be updated according to the team needs.
+It was defined that we will use JavaScript patterns suggested by Felix Geisendörfer and available on [github](https://github.com/felixge/node-style-guide). We only selected things of our interest and the style sheet will be updated according to the team needs.
 
 ### No trailing whitespace
 
